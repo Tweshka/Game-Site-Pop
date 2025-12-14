@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игровой портал</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header class="site-header">
+        <h1>Мир Игр</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Главная</a></li>
+                <li><a href="#games">Игры</a></li>
+                <li><a href="#reviews">Обзоры</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <!-- Баннер -->
+    <section id="home" class="banner">
+        <div class="container">
+            <h2>Добро пожаловать в игровой мир!</h2>
+            <p>Здесь собраны лучшие игровые новинки и полезные советы.</p>
+            <button onclick="scrollToSection('games')">Посмотреть игры</button>
+        </div>
+    </section>
+    
+    <!-- Популярные игры -->
+    <section id="games" class="popular-games">
+        <div class="container">
+            <h2>Популярные игры</h2>
+            <div class="game-list">
+                <div class="game-card">
+                    <h3>Cyberpunk 2077</h3>
+                    <p>Открой тайны будущего мира киберпанка.</p>
+                </div>
+                <div class="game-card">
+                    <h3>The Witcher 3</h3>
+                    <p>Отправься в захватывающее приключение с Геральтом из Ривии.</p>
+                </div>
+                <div class="game-card">
+                    <h3>Red Dead Redemption 2</h3>
+                    <p>Становись частью Дикого Запада.</p>
+                </div>
+                <div class="game-card">
+                    <h3>Horizon Zero Dawn</h3>
+                    <p>Путешествуй по постапокалиптическому миру.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Последние обзоры -->
+    <section id="reviews" class="latest-reviews">
+        <div class="container">
+            <h2>Последние обзоры</h2>
+            <div class="review-list">
+                <div class="review-item">
+                    <h3>God of War Ragnarök</h3>
+                    <p>Один из лучших экшенов последних лет.</p>
+                </div>
+                <div class="review-item">
+                    <h3>Starfield</h3>
+                    <p>Игра мечты фанатов научной фантастики.</p>
+                </div>
+                <div class="review-item">
+                    <h3>Final Fantasy XVI</h3>
+                    <p>Продолжение легендарной серии JRPG.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Подвал -->
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <p>© 2025 Мир Игр. Все права защищены.</p>
+            <p>Связаться с нами: info@mirigr.ru</p>
+        </div>
+    </footer>
+</body>
+<script>
+    function scrollToSection(id) {
+        document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+</script>
+</html>
